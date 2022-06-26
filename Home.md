@@ -1,4 +1,4 @@
-# Custom Serious Sam Executable
+## Custom Serious Sam Executable
 
 This custom Serious Sam Classic executable file includes a number of modern enhancements that aren't present in the original code, nor in the official Steam patch.
 
