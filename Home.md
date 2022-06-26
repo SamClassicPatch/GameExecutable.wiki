@@ -24,7 +24,13 @@ This project is based on **Serious Engine 1 SDK** (v1.05 or v1.07), meaning that
 - Reworked "Wide screen" (`sam_bWideScreen`) functionality and replaced the command with `sam_bAdjustForAspectRatio` (enabled by default).
 - `[Steam*]` Weapon viewmodel FOV is now adjusted according to the aspect ratio (`sam_bFixViewmodelFOV` command).
 
-`[Steam]` - included in the official Steam patch.
-`[Steam*]` - partial inclusion in the official patch. For example, Steam patch lacks 21:9 resolutions and mip distance adjustments are buggy.
+```
+[Steam] - included in the official Steam patch.
+[Steam*] - partial inclusion in the official patch.
+ - Lack of 21:9 and other resolutions.
+ - Only one master server protocol.
+ - Mip distance adjustments are broken.
+ - Weapon viewmodel positions are being changed instead of the FOV.
+```
 
 Values of commands from this custom executable are stored in `Scrips/CustomSymbols.ini` config file but only if they've been changed at least once.
