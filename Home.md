@@ -1,10 +1,10 @@
-## Custom Serious Sam Executable
+## Patched Serious Sam Executable
 
 This custom Serious Sam Classic executable file includes a number of modern enhancements that aren't present in the original code, nor in the official Steam patch.
 
 Original source code of the executable is taken from the `SeriousSam` project from [Serious Engine 1.10](https://github.com/Croteam-official/Serious-Engine).
 
-This project is based on **Serious Engine 1 SDK** (v1.05 or v1.07), meaning that it's perfectly compatible with vanilla classics.
+This project is based on **Serious Engine 1 SDK**, meaning that it's perfectly compatible with vanilla classic games.
 
 ## Key features
 - `Steam` Aspect ratio button, separating resolutions into different lists.
