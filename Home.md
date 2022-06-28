@@ -54,3 +54,7 @@ This Serious Sam executable patch includes a number of its own commands for mani
   - `2` / `MS_GAMEAGENT` - GameAgent protocol (from SE1.10).
 
 Values of commands from this custom executable are stored in `Scrips/CustomSymbols.ini` config file but only if they've been changed at least once.
+
+## Notes
+- If you wish to change player view FOV, it's advised to use `sam_fCustomFOV` command from now on instead of `plr_fFOV` unless you want closer zoom in Cooperative gamemode. In which case it's advised to disable `sam_bUseVerticalFOV` and set `sam_fCustomFOV` to `-1`.
+- `sam_bFullscreen` command has been removed and `sam_iWindowMode` took its place, which is being saved in `PersistentSymbols.ini` instead of `CustomSymbols.ini` in order to properly set window mode upon game start.
