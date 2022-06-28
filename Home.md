@@ -6,6 +6,13 @@ Original source code of the executable is taken from the `SeriousSam` project fr
 
 This project is based on **Serious Engine 1 SDK**, meaning that it's perfectly compatible with vanilla classic games.
 
+This patch is available for:
+- Serious Sam: The First Encounter v1.05
+- Serious Sam: The Second Encounter v1.05
+- Serious Sam: The Second Encounter v1.07
+
+[Download the latest release here.](https://github.com/DreamyCecil/SamExePatch/releases/latest)
+
 ## Key features
 - `Steam` Aspect ratio button, separating resolutions into different lists.
 - `Steam*` More screen resolutions. Includes 4:3, 16:9, 16:10 and 21:9 resolutions as well as other resolutions of similar formats in those lists, such as 5:4 (under 4:3) and 3:2 (under 16:10).
