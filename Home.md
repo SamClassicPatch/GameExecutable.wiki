@@ -6,7 +6,7 @@ Original source code of the executable is taken from the `SeriousSam` project fr
 
 This project is based on **Serious Engine 1 SDK**, meaning that it's perfectly compatible with vanilla classic games.
 
-### The patch is available for
+### Supported games
 - Serious Sam: The First Encounter v1.05
 - Serious Sam: The Second Encounter v1.05
 - Serious Sam: The Second Encounter v1.07
