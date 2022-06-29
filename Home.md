@@ -13,7 +13,7 @@ This project is based on **Serious Engine 1 SDK**, meaning that it's perfectly c
 
 [Download the latest release here.](https://github.com/DreamyCecil/SamExePatch/releases/latest)
 
-## Key features
+## Features
 - `Steam` Aspect ratio button, separating resolutions into different lists.
 - `Steam*` More screen resolutions. Includes 4:3, 16:9, 16:10 and 21:9 resolutions as well as other resolutions of similar formats in those lists, such as 5:4 (under 4:3) and 3:2 (under 16:10).
 - Borderless window mode. "Fullscreen" switch has been replaced with the "Window Mode" that includes "Window", "Borderless" and "Fullscreen" options.
