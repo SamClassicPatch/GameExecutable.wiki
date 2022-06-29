@@ -30,6 +30,7 @@ This project is based on **Serious Engine 1 SDK**, meaning that it's perfectly c
 - `Steam*` Fixed mip distances on wider resolutions that caused things to disappear sooner on the same vertical FOV.
 - Reworked "Wide screen" functionality that fixes HUD display on wider resolutions (enabled by default).
 - `Steam*` Weapon viewmodel FOV is now adjusted according to the aspect ratio.
+- Separation of config options (such as `Game Options` or configs in `Advanced Options`) into groups under different option tabs for easier navigation.
 
 ```
 Steam - included in the official Steam patch.
