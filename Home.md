@@ -70,5 +70,5 @@ Values of commands from this patched executable are stored in `Scripts/CustomSym
 - If you get an error *"Cannot set function patch..."*, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
 
 ## Special thanks
-- **ZCaliptium** - tips and ideas
+- @ZCaliptium - tips and ideas 
 - **Supersniper98** - testing
