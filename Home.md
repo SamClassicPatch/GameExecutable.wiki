@@ -68,3 +68,7 @@ Values of commands from this patched executable are stored in `Scripts/CustomSym
 - If you wish to change player view FOV, it's advised to use `sam_fCustomFOV` command from now on instead of `plr_fFOV` unless you want closer zoom in Cooperative gamemode. In which case it's advised to disable `sam_bUseVerticalFOV` and set `sam_fCustomFOV` to `-1`.
 - `sam_bFullscreen` command has been removed and `sam_iWindowMode` took its place, which is being saved in `Scripts/PersistentSymbols.ini` instead of `Scripts/CustomSymbols.ini` in order to properly set window mode upon game start.
 - If you get an error *"Cannot set function patch..."*, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
+
+## Special thanks
+- **ZCaliptium** - tips and ideas
+- **Supersniper98** - testing
