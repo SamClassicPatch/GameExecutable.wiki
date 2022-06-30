@@ -24,6 +24,26 @@ CShellSymbol *pssAPI = _pShell->GetSymbol("PatchAPI", TRUE);
 
 if (pssAPI != NULL) {
   CPatchAPI *pAPI = (CPatchAPI *)pssAPI->ss_pvValue;
-  // Then access any of the API fields through the 'pAPI' pointer
+  // Access any of the API fields through the 'pAPI' pointer
+}
+```
+
+Or via less direct module handles:
+
+```cpp
+#include "PatchAPI.h"
+
+...
+
+// Get instance of the running executable
+HMODULE pEXE = GetModuleHandle(_fnmApplicationExe.FileName() + ".exe");
+
+if (pEXE != NULL) {
+  // Get API pointer from the executable module
+  CPatchAPI *pAPI = (CPatchAPI *)GetProcAddress(pEXE, "_pPatchAPI");
+
+  if (pAPI != NULL) {
+    // Access any of the API fields through the 'pAPI' pointer
+  }
 }
 ```
