@@ -1,6 +1,6 @@
 ## Patched Serious Sam Executable
 
-This custom Serious Sam Classic executable file includes a number of modern enhancements that aren't present in the original code, nor in the official Steam patch.
+This custom Serious Sam Classic patch includes a number of modern enhancements that aren't present in the original code, nor the official Steam patches.
 
 Original source code of the executable is taken from the `SeriousSam` project from [Serious Engine 1.10](https://github.com/Croteam-official/Serious-Engine).
 
