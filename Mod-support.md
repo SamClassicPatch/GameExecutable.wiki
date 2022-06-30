@@ -1,0 +1,29 @@
+This Serious Sam patch supports all mods for the vanilla game. But there are also new features available for modders, who wish to utilize the new executable and its features.
+
+## Patch detection
+In order to determine whether or not your mod is being played with this Serious Sam patch, you can try checking for the existence of `PatchAPI` symbol like this:
+
+```cpp
+CShellSymbol *pssAPI = _pShell->GetSymbol("PatchAPI", TRUE);
+
+if (pssAPI != NULL) {
+  // Playing with the Serious Sam patch
+} else {
+  // Playing without the Serious Sam patch
+}
+```
+
+You can also utilize this API in your own mod by including [`Cecil/PatchAPI.h`](https://github.com/DreamyCecil/SamExePatch/blob/master/Cecil/PatchAPI.h) header file into your mod and access this API class using previously retrieved shell symbol like this:
+
+```
+#include "PatchAPI.h"
+
+...
+
+CShellSymbol *pssAPI = _pShell->GetSymbol("PatchAPI", TRUE);
+
+if (pssAPI != NULL) {
+  CPatchAPI *pAPI = (CPatchAPI *)pssAPI->ss_pvValue;
+  // Then access any of the API fields through the 'pAPI' pointer
+}
+```
