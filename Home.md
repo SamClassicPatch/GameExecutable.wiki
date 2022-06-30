@@ -68,6 +68,7 @@ Values of commands from this patched executable are stored in `Scripts/CustomSym
 
 ## Notes
 - If you wish to change player view FOV, it's advised to use `sam_fCustomFOV` command from now on instead of `plr_fFOV` unless you want closer zoom in Cooperative gamemode. In which case it's advised to disable `sam_bUseVerticalFOV` and set `sam_fCustomFOV` to `-1`.
+- If HUD seems too big and overlaps with other elements (especially while using `sam_bAdjustForAspectRatio`), consider scaling the HUD down using `hud_fScaling`. The value of `0.75` seems good enough even for 21:9.
 - `sam_bFullscreen` command has been removed and `sam_iWindowMode` took its place, which is being saved in `Scripts/PersistentSymbols.ini` instead of `Scripts/CustomSymbols.ini` in order to properly set window mode upon game start.
 - If you get an error *"Cannot set function patch..."*, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
 
