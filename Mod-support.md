@@ -7,9 +7,9 @@ In order to determine whether or not your mod is being played with this Serious 
 CShellSymbol *pssAPI = _pShell->GetSymbol("PatchAPI", TRUE);
 
 if (pssAPI != NULL) {
-  // Playing with the Serious Sam patch
+  // Playing with this Serious Sam patch
 } else {
-  // Playing without the Serious Sam patch
+  // Playing without this Serious Sam patch
 }
 ```
 
