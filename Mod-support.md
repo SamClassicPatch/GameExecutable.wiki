@@ -36,15 +36,22 @@ Or via less direct module handles:
 
 ...
 
+CPatchAPI *pAPI = NULL;
+  
 // Get instance of the running executable
-HMODULE pEXE = GetModuleHandle(_fnmApplicationExe.FileName() + ".exe");
+const CTFileName fnEXE = _fnmApplicationPath + _fnmApplicationExe;
+HMODULE pEXE = GetModuleHandleA(fnEXE);
 
 if (pEXE != NULL) {
   // Get API pointer from the executable module
-  CPatchAPI *pAPI = (CPatchAPI *)GetProcAddress(pEXE, "_pPatchAPI");
+  void *pPointerToAPI = GetProcAddress(pEXE, "_pPatchAPI");
 
-  if (pAPI != NULL) {
-    // Access any of the API fields through the 'pAPI' pointer
+  if (pPointerToAPI != NULL) {
+    pAPI = *(CPatchAPI **)pPointerToAPI;
   }
+}
+
+if (pAPI != NULL) {
+  // Access any of the API fields through the 'pAPI' pointer
 }
 ```
