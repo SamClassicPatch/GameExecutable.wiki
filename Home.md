@@ -15,7 +15,7 @@ This custom Serious Sam Classic patch includes a lot of modern enhancements that
   - If you want closer zoom in Cooperative gamemode, you can continue using `plr_fFOV` but then it's advised to disable `sam_bUseVerticalFOV` and set custom FOV commands to `-1`.
 - If HUD seems too big and overlaps with other elements (especially with `sam_bAdjustForAspectRatio` on), consider scaling the HUD down using `hud_fScaling`. The value of `0.75` seems good enough even for 21:9 resolutions.
 - `sam_bFullscreen` command has been replaced with `sam_iWindowMode`, which is still saved in `Scripts/PersistentSymbols.ini` instead of `Scripts/CustomSymbols.ini`.
-- If you get an error *"Cannot set function patch..."* on game start, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
+- If you get an error *"Cannot set function patch..."* upon game start, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
 
 ## Special thanks
 - [**ZCaliptium**](https://github.com/zcaliptium) - tips and ideas 
