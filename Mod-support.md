@@ -14,7 +14,7 @@ if (pssAPI != NULL) {
 ```
 
 ## API utilization
-You can also utilize this API in your own mod by including [`Cecil/PatchAPI.h`](https://github.com/DreamyCecil/SamExePatch/blob/master/Cecil/PatchAPI.h) header file into your mod and access this API class using previously retrieved shell symbol like this:
+You can also utilize this API in your own mod by including [`Cecil/PatchAPI.h`](https://github.com/SamClassicPatch/GameExecutable/blob/master/Cecil/PatchAPI.h) header file into your mod and access this API class using previously retrieved shell symbol like this:
 
 ```cpp
 #include "PatchAPI.h"
