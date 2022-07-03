@@ -1,6 +1,17 @@
 This Serious Sam patch includes a number of its own commands for manipulating new features or just disabling them.
 
+Values of commands from the patch are stored in `Scripts/CustomSymbols.ini` config file but only if they've been changed at least once.
+
+## Functions
 - `PatchInfo()` - Display information about the patched executable. Includes release version number.
+- `cht_WallWalking()` - Toggle wall walking for all local players **(not multiplayer synchronized!)**.
+- `cht_Noclip()` - Toggle noclip mode for all local players **(not multiplayer synchronized!)**.
+- `cht_SetHealth(INDEX)` - Set some health for all local players **(not multiplayer synchronized!)**.
+  - Example: `cht_SetHealth(1000)` - Sets 1000 health for all players.
+- `cht_CreateWeapon(INDEX)` - Create `WeaponItem` of a specific type at all local players **(not multiplayer synchronized!)**.
+  - Example: `cht_CreateWeapon(4)` - Creates Tommygun item.
+
+## Commands
 - `sam_bBackgroundGameRender` - Keep rendering the game while in menu instead of the menu background (enabled by default).
 - `sam_bAdjustForAspectRatio` - Set screen's wide adjustment according to the aspect ratio of the game window; fixes HUD display on wide resolutions (enabled by default; replaces `sam_bWideScreen`).
 - `sam_bOptionTabs` - Toggle config option separation by tabs on the left (enabled by default).
@@ -20,4 +31,7 @@ This Serious Sam patch includes a number of its own commands for manipulating ne
   - `1` / `MS_DARKPLACES` - DarkPlaces protocol.
   - `2` / `MS_GAMEAGENT` - GameAgent protocol (from SE1.10).
 
-Values of commands from this patched executable are stored in `Scripts/CustomSymbols.ini` config file but only if they've been changed at least once.
+## Debug functions
+- `ListPatches()` - Display all available function patches under their respective index.
+- `EnablePatch(INDEX)` - Set function patch under some index.
+- `DisablePatch(INDEX)` - Remove function patch under some index.
