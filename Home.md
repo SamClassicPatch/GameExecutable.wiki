@@ -1,8 +1,8 @@
 This custom Serious Sam Classic patch includes a lot of modern enhancements that aren't present in the original code, nor the official Steam patches.
 
-- [List of features](https://github.com/DreamyCecil/SamExePatch/wiki/List-of-features)
-- [Console commands](https://github.com/DreamyCecil/SamExePatch/wiki/Console-commands)
-- [Download latest release](https://github.com/DreamyCecil/SamExePatch/releases/latest)
+- [List of features](https://github.com/SamClassicPatch/GameExecutable/wiki/List-of-features)
+- [Console commands](https://github.com/SamClassicPatch/GameExecutable/wiki/Console-commands)
+- [Download latest release](https://github.com/SamClassicPatch/GameExecutable/releases/latest)
 
 ### Supported games
 - Serious Sam: The First Encounter v1.05
