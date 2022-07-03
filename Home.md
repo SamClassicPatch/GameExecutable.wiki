@@ -22,6 +22,7 @@ This custom Serious Sam Classic patch includes a lot of modern enhancements that
 - `sam_bFullscreen` command has been replaced with `sam_iWindowMode`, which is still saved in `Scripts/PersistentSymbols.ini` instead of `Scripts/CustomSymbols.ini`.
 
 - If you get an error *"Cannot set function patch..."* upon game start, make sure that you've installed the executable for the right game version. Otherwise try restarting your PC.
+  - If you keep getting the error, create `PatcherOutput` file (without extension) in the same directory as the EXE file to see where exactly it fails.
 
 ## Special thanks
 - [**ZCaliptium**](https://github.com/zcaliptium) - tips and ideas 
