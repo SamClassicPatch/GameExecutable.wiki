@@ -34,4 +34,6 @@ Values of commands from the patch are stored in `Scripts/CustomSymbols.ini` conf
 ## Debug functions
 - `ListPatches()` - Display all available function patches under their respective index.
 - `EnablePatch(INDEX)` - Set function patch under some index.
+  - Example: `EnablePatch(0)` - Sets patch under the first index.
 - `DisablePatch(INDEX)` - Remove function patch under some index.
+  - Example: `DisablePatch(0)` - Removes patch under the first index.
