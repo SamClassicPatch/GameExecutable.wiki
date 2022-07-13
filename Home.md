@@ -1,3 +1,5 @@
+# This wiki is now obsolete and the [new one is being hosted in the SuperProject repository](https://github.com/SamClassicPatch/SuperProject/wiki), as well as newer releases! This wiki is for version 1.1.2.
+
 This custom Serious Sam Classic patch includes a lot of modern enhancements that aren't present in the original code, nor the official Steam patches.
 
 - [List of features](https://github.com/SamClassicPatch/GameExecutable/wiki/List-of-features)
